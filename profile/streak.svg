@@ -11,7 +11,7 @@
 
   <!-- Total Contributions -->
   <g transform="translate(50, 48)">
-    <text class="stat-number" fill="#70a5fd" text-anchor="middle" x="55">228</text>
+    <text class="stat-number" fill="#70a5fd" text-anchor="middle" x="55">59</text>
     <text class="stat-label" fill="#38bdae" text-anchor="middle" x="55" y="30">Total Contributions</text>
     <text class="date-range" text-anchor="middle" x="55" y="50">Past Year</text>
   </g>
@@ -30,8 +30,8 @@
 
   <!-- Longest Streak -->
   <g transform="translate(340, 48)">
-    <text class="stat-number" fill="#70a5fd" text-anchor="middle" x="55">19</text>
+    <text class="stat-number" fill="#70a5fd" text-anchor="middle" x="55">3</text>
     <text class="stat-label" fill="#38bdae" text-anchor="middle" x="55" y="30">Longest Streak</text>
-    <text class="date-range" text-anchor="middle" x="55" y="50">Oct 19, 2026 - Nov 6, 2026</text>
+    <text class="date-range" text-anchor="middle" x="55" y="50">Aug 12, 2026 - Aug 14, 2026</text>
   </g>
 </svg>
